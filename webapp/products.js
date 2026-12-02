@@ -3,7 +3,7 @@ const PRODUCTS = [
         "id": 1,
         "name": "PLUTON",
         "desc": "Фитильные петарды от Triplex (20 шт. в пачке). Яркая красная вспышка и мощный взрыв.",
-        "price": 500,
+        "price": 40,
         "stock": 10,
         "images": [
             "img/pluton_1.jpg",
