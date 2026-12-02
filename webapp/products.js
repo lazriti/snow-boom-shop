@@ -100,7 +100,7 @@ const PRODUCTS = [
         "id": 9,
         "name": "CRAZY ROBOTS",
         "desc": "Фитильные петарды (12 шт. в пачке). Яркая вспышка и мощный громкий хлопок.",
-        "price": 700,
+        "price": 150,
         "stock": 18,
         "images": [
             "img/crazyrobots_1.jpg",
