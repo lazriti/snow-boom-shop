@@ -433,55 +433,13 @@ function submitOrder() {
     const orderData = { name, username, comment, items: itemsList, total };
     saveToHistory(orderData);
 
-    if (tg && tg.initData) {
-        tg.sendData(JSON.stringify(orderData));
+    if (tg) {
+        try {
+            tg.sendData(JSON.stringify(orderData));
+        } catch (e) {
+            alert("Откройте магазин через кнопку «Открыть магазин SNOW BOOM» после команды /start");
+        }
     } else {
-        alert(`Тестовый заказ оформлен!\nИмя: ${name}\nЮзернейм: ${username}\nСумма: ${total} ₽\nЗаказ добавлен в «Мои заказы» (🕒).`);
-        cart = {};
-        updateCartBar();
-        renderProducts(false);
+        alert("Откройте магазин внутри Telegram через кнопку после команды /start");
     }
 }
-
-// Падающий снег
-const canvas = document.getElementById('snow-canvas');
-if (canvas) {
-    const ctx = canvas.getContext('2d');
-    let width = canvas.width = window.innerWidth;
-    let height = canvas.height = window.innerHeight;
-
-    const snowflakes = Array.from({ length: 45 }, () => ({
-        x: Math.random() * width,
-        y: Math.random() * height,
-        r: Math.random() * 3 + 1.5,
-        d: Math.random() * 1.2 + 0.5
-    }));
-
-    function drawSnow() {
-        ctx.clearRect(0, 0, width, height);
-        ctx.fillStyle = "rgba(147, 197, 253, 0.7)";
-        ctx.beginPath();
-        snowflakes.forEach(f => {
-            ctx.moveTo(f.x, f.y);
-            ctx.arc(f.x, f.y, f.r, 0, Math.PI * 2, true);
-        });
-        ctx.fill();
-        snowflakes.forEach(f => {
-            f.y += f.d;
-            if (f.y > height) {
-                f.y = -5;
-                f.x = Math.random() * width;
-            }
-        });
-        requestAnimationFrame(drawSnow);
-    }
-
-    window.addEventListener('resize', () => {
-        width = canvas.width = window.innerWidth;
-        height = canvas.height = window.innerHeight;
-    });
-
-    drawSnow();
-}
-
-renderProducts(false);
