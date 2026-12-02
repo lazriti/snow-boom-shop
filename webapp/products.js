@@ -107,16 +107,5 @@ const PRODUCTS = [
             "img/crazyrobots_2.jpg"
         ],
         "video": ""
-    },
-    {
-        "id": 10,
-        "name": "жома",
-        "desc": "ьавдвдв",
-        "price": 666,
-        "stock": 91,
-        "images": [
-            "img/item_10_1.jpg"
-        ],
-        "video": ""
     }
 ];
