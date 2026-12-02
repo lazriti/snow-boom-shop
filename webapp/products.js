@@ -88,7 +88,7 @@ const PRODUCTS = [
         "id": 8,
         "name": "KING-KONG",
         "desc": "Крупные фитильные петарды повышенной мощности. Оглушительный взрыв и яркая вспышка.",
-        "price": 1400,
+        "price": 500,
         "stock": 3,
         "images": [
             "img/kingkong_1.jpg",
