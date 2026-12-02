@@ -136,7 +136,10 @@
         </div>
     </div>
 
-    <script src="products.js"></script>
-    <script src="app.js"></script>
+    <script>
+        const v = Date.now();
+        document.write('<script src="products.js?v=' + v + '"><\/script>');
+        document.write('<script src="app.js?v=' + v + '"><\/script>');
+    </script>
 </body>
 </html>
