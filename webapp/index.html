@@ -29,13 +29,13 @@
                 <p>Взорви этот Новый год!</p>
             </div>
             <button class="header-history-btn" onclick="openHistory()" title="Мои заказы">
-    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/>
-        <rect x="9" y="3" width="6" height="4" rx="1"/>
-        <path d="M9 12h6"/>
-        <path d="M9 16h4"/>
-    </svg>
-</button>
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M9 5H7a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V7a2 2 0 0 0-2-2h-2"/>
+                    <rect x="9" y="3" width="6" height="4" rx="1"/>
+                    <path d="M9 12h6"/>
+                    <path d="M9 16h4"/>
+                </svg>
+            </button>
         </header>
 
         <!-- Заголовок каталога и фильтр -->
@@ -80,7 +80,6 @@
     </div>
 
     <!-- Модальное окно корзины -->
-    <!-- Модальное окно корзины -->
     <div class="modal hidden" id="cart-modal">
         <div class="modal-content">
             <div class="modal-header">
@@ -101,19 +100,6 @@
             <div class="cart-items" id="cart-items"></div>
             
             <div class="order-form">
-                <h3>Контактные данные</h3>
-                <input type="text" id="user-name" placeholder="Ваше имя *" required>
-                <input type="text" id="user-contact" placeholder="@username (только на английском) *" autocomplete="off" required>
-                <span class="input-hint">Обязательно с @ и только английскими буквами</span>
-                <textarea id="user-comment" placeholder="Комментарий к заказу (необязательно)"></textarea>
-            </div>
-
-            <div class="modal-footer">
-                <div class="final-price">Итого: <span id="modal-total">0</span> ₽</div>
-                <button class="submit-btn" onclick="submitOrder()">Оформить заказ</button>
-            </div>
-        </div>
-    </div>
                 <h3>Контактные данные</h3>
                 <input type="text" id="user-name" placeholder="Ваше имя *" required>
                 <input type="text" id="user-contact" placeholder="@username (только на английском) *" autocomplete="off" required>
