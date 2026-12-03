@@ -65,7 +65,7 @@ const PRODUCTS = [
         "name": "АРМАГЕДДОН",
         "desc": "Крупные фитильные петарды серии «Русская петарда» (3 шт. в пачке). Мощный раскатистый взрыв.",
         "price": 500,
-        "stock": 3,
+        "stock": 2,
         "images": [
             "img/armageddon_1.jpg",
             "img/armageddon_2.jpg"
