@@ -41,7 +41,7 @@ const PRODUCTS = [
         "name": "GROM 1",
         "desc": "Фитильные петарды (20 шт. в пачке) с очень громким хлопком, яркой белой вспышкой и дымовым шлейфом.",
         "price": 30,
-        "stock": 54,
+        "stock": 40,
         "images": [
             "img/grom1_1.jpg",
             "img/grom1_2.jpg"
