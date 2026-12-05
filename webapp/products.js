@@ -16,7 +16,7 @@ const PRODUCTS = [
         "name": "COBRA",
         "desc": "Фитильные петарды в камуфляже с зелёным фитилём. Громкий хлопок и стабильная задержка.",
         "price": 100,
-        "stock": 18,
+        "stock": 10,
         "images": [
             "img/cobra_2.jpg",
             "img/cobra_1.jpg"
