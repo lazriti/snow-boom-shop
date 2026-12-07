@@ -28,7 +28,7 @@ const PRODUCTS = [
         "name": "BLACK МАМБА",
         "desc": "Мощнейшие фитильные петарды от ТМ «Волк» уровня Корсар-14+ (20 г состава). Яркая вспышка и громовой удар.",
         "price": 350,
-        "stock": 4,
+        "stock": 1,
         "images": [
             "img/mamba_3.jpg",
             "img/mamba_1.jpg",
@@ -65,7 +65,7 @@ const PRODUCTS = [
         "name": "АРМАГЕДДОН",
         "desc": "Крупные фитильные петарды серии «Русская петарда» (3 шт. в пачке). Мощный раскатистый взрыв.",
         "price": 500,
-        "stock": 1,
+        "stock": 0,
         "images": [
             "img/armageddon_1.jpg",
             "img/armageddon_2.jpg"
@@ -101,7 +101,7 @@ const PRODUCTS = [
         "name": "CRAZY ROBOTS",
         "desc": "Фитильные петарды (12 шт. в пачке). Яркая вспышка и мощный громкий хлопок.",
         "price": 150,
-        "stock": 13,
+        "stock": 10,
         "images": [
             "img/crazyrobots_1.jpg",
             "img/crazyrobots_2.jpg"
